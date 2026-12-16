@@ -1,0 +1,11 @@
+$ git push origin main   # (2026-12-17 00:51:09 +0800)
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: Review all repository rules at https://github.com/Tumee2045/F.CSA313-lab15/rules?ref=refs%2Fheads%2Fmain        
+remote: 
+remote: - Changes must be made through a pull request.        
+remote: 
+remote: - Required status check "build" is expected.        
+remote: 
+To https://github.com/Tumee2045/F.CSA313-lab15.git
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/Tumee2045/F.CSA313-lab15.git'
